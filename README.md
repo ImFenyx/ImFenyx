@@ -1,6 +1,6 @@
 <p align="center">
-  <img width="58%" src="https://github-readme-stats.vercel.app/api?username=ImFenyx&show_icons=true&theme=catppuccin_mocha&title_color=cba6f7&border_radius=10" />
-  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs?username=ImFenyx&show_icons=true&theme=catppuccin_mocha&title_color=cba6f7&layout=compact&langs_count=8&border_radius=9" />
+  <img width="58%" src="https://github-stats-extended.vercel.app/api?username=ImFenyx&hide_title=false&show_icons=true&include_all_commits&theme=catppuccin_mocha&title_color=cba6f7" />
+  <img width="38%" src="https://github-stats-extended.vercel.app/api/top-langs?username=ImFenyx&show_icons=true&theme=catppuccin_mocha&title_color=cba6f7&layout=compact&langs_count=8" />
 </p>
 
 <p align="center">
